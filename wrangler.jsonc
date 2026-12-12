@@ -1,0 +1,11 @@
+{
+  "name": "gundem",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": { "directory": ".", "binding": "ASSETS" },
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [{ "name": "PUSH", "class_name": "PushBox" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PushBox"] }]
+}
